@@ -1,0 +1,24 @@
+<h2>Employee list</h2>
+<table border="">
+    <tr>
+        <th>name</th>
+        <th>age</th>
+        <th>phone</th>
+        <th>email</th>
+        <th>experience</th>
+        <th>department</th>
+    </tr>
+    {% for i in employee %}
+
+    <tr>
+        <td>{{i.name}}</td>
+        <td>{{i.age}}</td>
+        <td>{{i.phone}}</td>
+        <td>{{i.email}}</td>
+        <td>{{i.experience}}</td>
+        <td>{{i.department}}</td>
+
+
+    </tr>
+    {% endfor %}
+</table>
